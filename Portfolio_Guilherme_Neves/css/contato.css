@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Cabin:ital,wght@0,400..700;1,400..700&family=Jost:ital,wght@0,100..900;1,100..900&display=swap');
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color:#212844;;
+    font-family: "Cabin", sans-serif;  
+}
+
+header h1{
+    text-align: center;
+    padding: 5rem;
+    color: #212844;
+    background-color: #F0E7D6;
+}
+
+nav {
+    margin: auto;
+    padding: 2rem;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav li a {
+    text-decoration: none;
+    padding: 24px;
+    background-color: #F0E7D6;
+    border-radius: 16px;
+}
+
+nav li a:hover {
+    color: #F0E7D6;
+    background-color:#212844;
+}
+
+body main {
+    padding: 3rem;
+    width: 50%;
+    margin: auto;
+    text-align:center;
+    color: #F0E7D6;
+}
+
+.container {
+    display: flex;
+    gap: 3px;
+}
+
+
